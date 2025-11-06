@@ -1,16 +1,11 @@
 
 <div align="center">
 
-<h1>
-  Victoria Kopylova
-</h1>
+![hiring](https://img.shields.io/badge/🎯%20ИЩУ%20РАБОТУ-FF1493?style=for-the-badge)
+
+# Victoria Kopylova
 
 ### 📊 BI/Data Analyst | SQL Enthusiast
-
-![hiring](https://img.shields.io/badge/⭐%20LOOKING%20FOR%20OPPORTUNITIES-blue?style=for-the-badge)
-![status](https://img.shields.io/badge/available-brightgreen?style=for-the-badge)
-
-
 
 <a href="https://t.me/phineaeas">
   <img src="https://img.shields.io/badge/Telegram-%230088cc.svg?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
@@ -20,35 +15,27 @@
 </a>
 
 
+## 💻 Tech Stack
 
-<div align="center">
-
-### 💻 Tech Stack
-
-#### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
-#### Data & BI
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-## 🤝 Let's Connect!
-
-<div align="center">
-
-**Have a question or proposal?**
-
-Feel free to reach out! I'm always open to new opportunities and collaborations.
-
-[📧 Email](mailto:kopylovavika1@gmail.com) • [💬 Telegram](https://t.me/your_phineaeas) 
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power%20BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 
+
+
+## 🎯 Featured Project
+
+### Superstore Sales Dashboard
+**Full-cycle BI:** EDA → SQL → Power BI
+
+[🔗 View on GitHub →](https://github.com/phineaeas/Superstore-Sales-Dashboard)
 
 ---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=phineaeas&style=flat-square&color=blue" alt="Profile views">
-</div>
 
+<img src="https://komarev.com/ghpvc/?username=phineaeas&style=flat-square&color=blue" alt="Profile views">
+
+</div>
