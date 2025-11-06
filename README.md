@@ -3,7 +3,7 @@
 
 ![hiring](https://img.shields.io/badge/🎯%20ИЩУ%20РАБОТУ-FF1493?style=for-the-badge)
 
-# Victoria Kopylova
+# Victoriia Kopylova
 
 ### 📊 BI/Data Analyst | SQL Enthusiast
 
